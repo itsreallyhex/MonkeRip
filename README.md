@@ -1,8 +1,10 @@
-# MonkeRip
+<h1 align="center">MonkeRip</h1>
 
-A PC VR mod that lets you grab a monkey's arm and pull it off, or tear the whole body in half.
+<p align="center">A PC VR mod that lets you grab a monkey's arm and pull it off, or tear the whole body in half.</p>
 
-![Tearing a practice dummy apart in VR, with blood on the floor](docs/rip.gif)
+<p align="center">
+  <img src="docs/rip.gif" alt="Tearing a practice dummy apart in VR, with blood on the floor" width="640">
+</p>
 
 ## What it does
 
