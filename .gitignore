@@ -1,0 +1,6 @@
+tests/
+bin/
+obj/
+sounds-download/
+*.csproj.user
+unity/
